@@ -1,5 +1,8 @@
 # Golang concurrent test
 
+My solution, with the cause of each problem and what I changed, is in
+[SOLUTION.md](SOLUTION.md).
+
 We're writing a `MeasuredWorker` that tries to parallelize and count the work done by a generic worker defined by the
 interface `Worker`.
 
